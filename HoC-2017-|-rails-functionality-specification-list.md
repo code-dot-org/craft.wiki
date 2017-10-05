@@ -1,7 +1,7 @@
 The following is a list of features describing the intended functionality of rails in Minecraft's Hour of Code 2017:
 
 (1)    A player will ‘use’ with a rail in front of them to hop into a Minecart at that location. The player will travel the direction he is facing. He cannot mount a rail in a direction that prohibits travel (ex: sideways).
-
+[[images/rails.jpg]]
 
 (2)   The player will travel the direction the were facing when they mounted the rail. They cannot control the speed or direction once they are in motion.
 
